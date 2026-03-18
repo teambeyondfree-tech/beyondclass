@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install anthropic python-dotenv rich pyyaml 2>&1 | tail -5)",
+      "Bash(pip3 install anthropic python-dotenv rich pyyaml 2>&1 | tail -10)",
+      "Bash(python3 -m pip install --break-system-packages anthropic python-dotenv rich pyyaml 2>&1 | tail -5)",
+      "Bash(cd \"/mnt/c/Users/marke/OneDrive/바탕 화면/홈페이지만들기/CEOBOT\" && python3 -c \"\nfrom api_server import app\nprint\\(f'FastAPI 앱 로드 성공! Routes: {len\\(app.routes\\)}개'\\)\nfor route in app.routes:\n    if hasattr\\(route, 'path'\\):\n        methods = getattr\\(route, 'methods', set\\(\\)\\)\n        print\\(f'  {methods or \\\\\"GET\\\\\"} {route.path}'\\)\n\" 2>&1)",
+      "Bash(kill %1 2>/dev/null\npython3 -m json.tool \"/mnt/c/Users/marke/OneDrive/바탕 화면/홈페이지만들기/CEOBOT/memory/ceo_profile.json\" 2>/dev/null | head -25\necho \"---\"\nwc -l \"/mnt/c/Users/marke/OneDrive/바탕 화면/홈페이지만들기/CEOBOT/memory/interaction_log.jsonl\"\necho \"---\"\nls \"/mnt/c/Users/marke/OneDrive/바탕 화면/홈페이지만들기/CEOBOT/memory/agents/\")",
+      "Bash(cd \"/mnt/c/Users/marke/OneDrive/바탕 화면/홈페이지만들기/CEOBOT/dashboard\" && npm install 2>&1)",
+      "Bash(mkdir -p ~/ceobot-dashboard && cp -r \"/mnt/c/Users/marke/OneDrive/바탕 화면/홈페이지만들기/CEOBOT/dashboard/\"* ~/ceobot-dashboard/)",
+      "Read(//home/marke/ceobot-dashboard/**)",
+      "Bash(npm install)",
+      "Bash(cd ~/ceobot-dashboard && npm run dev 2>&1)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000)",
+      "Bash(cd /home/marke/ceobot-dashboard && npx next build 2>&1 | tail -20)",
+      "Bash(npx next build 2>&1 | tail -10)",
+      "Bash(rm -rf /home/marke/ceobot-dashboard/.next && npx next build 2>&1 | tail -15)",
+      "Bash(chmod -R u+w /home/marke/ceobot-dashboard/.next 2>/dev/null; rm -rf /home/marke/ceobot-dashboard/.next)",
+      "Bash(pkill -f \"next dev\" 2>/dev/null; sleep 1; ls -la /home/marke/ceobot-dashboard/.next/ 2>&1 | head -5)",
+      "Bash(mkdir -p /home/marke/ceobot-dash2 && cp -r /home/marke/ceobot-dashboard/app /home/marke/ceobot-dashboard/components /home/marke/ceobot-dashboard/lib /home/marke/ceobot-dashboard/package.json /home/marke/ceobot-dashboard/tsconfig.json /home/marke/ceobot-dashboard/tailwind.config.ts /home/marke/ceobot-dashboard/postcss.config.js /home/marke/ceobot-dashboard/next.config.js /home/marke/ceobot-dash2/ 2>/dev/null; cp -r /home/marke/ceobot-dashboard/node_modules /home/marke/ceobot-dash2/ 2>/dev/null; echo \"복사 완료\")",
+      "Read(//home/marke/ceobot-dash2/**)",
+      "Bash(npx next build)",
+      "Bash(cp -r /home/marke/ceobot-dash2/.next /home/marke/ceobot-dashboard/.next-new 2>/dev/null && echo \"빌드 캐시 복사 완료\" || echo \"캐시 복사 실패 \\(중요하지 않음\\)\")",
+      "WebSearch"
+    ]
+  }
+}
